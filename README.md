@@ -55,7 +55,7 @@ Organizing and documentting a capstone project on GitHub.
 
 Author:
 Saraswathy
-Capstone-Project - Data Analytics
+Project - Data Analytics
 
 
 
